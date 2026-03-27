@@ -97,7 +97,7 @@
     "lru-cache": "^7.18.3",
     "ms": "2.1.2",
     "node-zendesk": "^5.0.13",
-    "nodemailer": "^6.9.14",
+    "nodemailer": "^8.0.4",
     "openai": "^4.52.1",
     "parse-domain": "^5.0.0",
     "passport": "^0.6.0",
