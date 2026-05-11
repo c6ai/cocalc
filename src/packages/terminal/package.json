@@ -33,7 +33,7 @@
     "@cocalc/util": "workspace:*",
     "awaiting": "^3.0.0",
     "debug": "^4.3.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "node-pty": "^1.0.0",
     "primus": "^8.0.7"
   },
